@@ -1,2 +1,2 @@
 * text=auto eol=lf
-quartz/** linguist-vendored
+quartz/** linguist-vendored=true
