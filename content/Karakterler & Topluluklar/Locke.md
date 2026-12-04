@@ -1,6 +1,9 @@
 #Cleavon #karakter
 
-**Locke** the Silver Scissors 
+### *Lakaplar*
+
+- The Silver Scissors
+- The Silver Barber
 
 ---
 ## Genel Bilgi

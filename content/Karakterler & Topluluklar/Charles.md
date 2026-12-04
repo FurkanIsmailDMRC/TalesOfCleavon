@@ -7,6 +7,7 @@ Mutant katilinin cinayetlerini sorgular.
 cesetlerdeki işaretleri çözmeye çalışır.
 
 ### *Lakaplar*
+
 - The Suspicious
 - The Golden Finder
 

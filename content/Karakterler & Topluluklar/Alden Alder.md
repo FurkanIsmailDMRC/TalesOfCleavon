@@ -1,5 +1,9 @@
 #karakter #alderyn #prens 
 
+### *Lakaplar*
+
+- The Orange Prince
+
 [[Alderyn]] krallığının prensi. Turnuvaları sürekli kazanıp rakibini küçümseyen, kibirli bir karakter.
 
 ## Fiziksel Özellikler

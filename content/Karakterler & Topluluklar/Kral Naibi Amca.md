@@ -2,7 +2,7 @@
 
 #### Lakaplar
 
-- Manipülatör 
+- The Manipulator 
 
 ---
 

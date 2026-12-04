@@ -2,7 +2,7 @@
 
 ### *Lakaplar*
 
-- The Addicted King (Bağımlı Kral)
+- The Addicted King
 
 ---
 ## Genel Bilgi

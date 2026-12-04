@@ -1,5 +1,9 @@
 #kral #neraxis #karakter 
 
+### *Lakaplar*
+
+- The Man Of People
+
 ---
 ## Genel Bilgi
 
