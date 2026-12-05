@@ -2,7 +2,7 @@
 
 ### *Lakaplar*
 
-- The Fearful
+- The Dread-Lord 
 - Black Edd 
 
 ---

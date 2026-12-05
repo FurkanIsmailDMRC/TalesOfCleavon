@@ -1,5 +1,9 @@
 #neraxis #karakter 
 
+### *Lakaplar*
+
+- The Whore (Halkan bir kesim arasında söylenir)
+
 ---
 ## Genel Bilgi
 
